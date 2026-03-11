@@ -1,0 +1,133 @@
+.offer{
+    width: 69%;
+    height: 70vh;
+    display: flex;
+    margin:  500px 0px 0px 100px;
+    padding: 0px 140px;
+    margin-bottom: 150px;
+    background: linear-gradient(180deg,#fde1ff 100% ,#e1ffea22 60%);
+}
+
+.offer-left{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+.offer-left h1{
+    color: #171717;
+    font-size: 80px;
+    font-weight: 600;
+}
+.offer-left p{
+    color: #171717;
+    font-size: 22px;
+    font-weight: 600;
+}
+.offer-left button{
+    width: 220px;
+    height: 50px;
+    border-radius: 20px;
+    background: #ff4141;
+    border: none;
+    color: white;
+    font-size: 22px;
+
+}
+.offer-right{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-top: 50px;
+}
+@media (max-width:1280px) {
+    .offer{
+        padding: 0px 80px;
+        /* margin-bottom: 120px; */
+        margin-top: 250px;
+    }
+    .offer-left h1{
+        font-size: 40px;
+    }
+    .offer-left p{
+        font-size: 18px;
+    }
+    .offer-right img{
+        width: 150px;
+    }
+    .offer-left button{
+        width: 110px;
+        height: 50px;
+        font-size: 18px;
+    }
+    .offer-right {
+        padding-top: 0px;
+    }
+}
+@media (max-width:1024px) {
+    .offer{
+        padding: 0px 60px;
+        margin-bottom: 80px;
+        height: 70vh;
+        width: 650px;
+    }
+    .offer-left h1{
+        font-size: 30px;
+    }
+    .offer-left p{
+        font-size: 16px;
+    }
+    .offer-right img{
+        width: 150px;
+    }
+    .offer-left button{
+        width: 100px;
+        height: 40px;   
+        font-size: 16px;
+    }
+    .offer-right {
+        padding-top: 0px;
+    }
+}
+@media (max-width:800px) {
+    .offer{
+        margin-bottom: 60px;
+        width: 450px;
+    }
+    .offer-left h1{
+        font-size: 22px;
+    }
+    .offer-left p{
+        font-size: 13px;
+    }
+    .offer-right img{
+        width: 140px;
+    }
+    .offer-left button{
+        width: 100px;
+        height: 30px;   
+        font-size: 12px;
+    }
+}
+@media (max-width:500px) {
+    .offer{
+        height: 25vh;
+        margin-bottom: 50px;
+    }
+    .offer-left h1{
+        font-size: 22px;
+    }
+    .offer-left p{
+        font-size: 13px;
+    }
+    .offer-right img{
+        width: 140px;
+    }
+    .offer-left button{
+        width: 100px;
+        height: 30px;   
+        font-size: 12px;
+    }
+}
